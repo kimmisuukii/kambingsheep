@@ -1,0 +1,1 @@
+Disclaimer: This malware is being used educational purposes. The author is not responsible for any misconduct or damages caused by this. Please be warn and take safety precaution when doing malware analysis.
